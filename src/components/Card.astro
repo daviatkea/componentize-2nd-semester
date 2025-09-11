@@ -2,15 +2,13 @@
 import Button from "./Button.astro";
 
 // const title = Astro.props.title;
-const { title } = Astro.props;
+const { title, copy } = Astro.props;
 ---
 
 <li>
   <h3>{title}</h3>
-  <hr />
   <p>
-    Learn the latest animation techniques to create stunning motion design and
-    captivate your audience.
+    {copy}
   </p>
   <Button />
 </li>
